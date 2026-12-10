@@ -8380,7 +8380,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "C0805C225K4RECAUTO"
+			(property "Manufacturer Part Number" "C0805C105J3RECAUTO"
 				(at 0 -19.05 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -32380,7 +32380,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "C0805C225K4RECAUTO"
+		(property "Manufacturer Part Number" "C0805C105J3RECAUTO"
 			(at 87.63 67.31 0)
 			(hide yes)
 			(show_name yes)
@@ -40991,7 +40991,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "C0805C225K4RECAUTO"
+		(property "Manufacturer Part Number" "C0805C105J3RECAUTO"
 			(at 107.95 59.69 0)
 			(hide yes)
 			(show_name yes)
