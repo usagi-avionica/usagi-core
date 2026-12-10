@@ -3742,7 +3742,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ic_interface:SN65HVD231QDRG4Q1"
+		(symbol "ic_interface:TCAN332GD"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3768,7 +3768,18 @@
 					)
 				)
 			)
-			(property "Footprint" "ic_interface:SN65HVD231QDRG4Q1"
+			(property "Footprint" "ic_interface:TCAN332GD"
+				(at 0 -8.89 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${KIPRJMOD}/library/datasheet/TCAN33x.pdf"
 				(at 0 -11.43 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3779,19 +3790,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "${KIPRJMOD}/library/datasheet/SN65HVD230_1_2Q-Q1.pdf"
-				(at 0 -13.97 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Description" "${MANUFACTURER} ${INTERFACE} ${DATA RATE} ${VOLTAGE} ${MINIMUM TEMPERATURE} ${MAXIMUM TEMPERATURE} ${PACKAGE} ${RATINGS}"
-				(at 0 -8.89 0)
+				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3802,6 +3802,17 @@
 				)
 			)
 			(property "Manufacturer" "Texas Instruments"
+				(at 0 -13.97 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "TCAN332GD"
 				(at 0 -16.51 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3812,7 +3823,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "SN65HVD231QDRG4Q1"
+			(property "Interface" "CAN transceiver"
 				(at 0 -19.05 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3823,7 +3834,7 @@
 					)
 				)
 			)
-			(property "Interface" "CAN transceiver"
+			(property "Data Rate" "5Mbps"
 				(at 0 -21.59 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3834,7 +3845,7 @@
 					)
 				)
 			)
-			(property "Data Rate" "1Mbps"
+			(property "Voltage" "3-3.6V"
 				(at 0 -24.13 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3845,7 +3856,7 @@
 					)
 				)
 			)
-			(property "Voltage" "3-3.6V"
+			(property "Minimum Temperature" "-40°C"
 				(at 0 -26.67 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3856,7 +3867,7 @@
 					)
 				)
 			)
-			(property "Minimum Temperature" "-40°C"
+			(property "Maximum Temperature" "+125°C"
 				(at 0 -29.21 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3867,7 +3878,7 @@
 					)
 				)
 			)
-			(property "Maximum Temperature" "+125°C"
+			(property "Package" "SOIC-8"
 				(at 0 -31.75 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3878,7 +3889,7 @@
 					)
 				)
 			)
-			(property "Package" "SOIC-8"
+			(property "Ratings" "AEC-Q100"
 				(at 0 -34.29 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -3889,19 +3900,8 @@
 					)
 				)
 			)
-			(property "Ratings" "AEC-Q100"
-				(at 0 -36.83 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Mass" "N/A"
-				(at 0 -39.37 0)
+				(at 0 -36.83 0)
 				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3921,7 +3921,7 @@
 					)
 				)
 			)
-			(symbol "SN65HVD231QDRG4Q1_0_0"
+			(symbol "TCAN332GD_0_0"
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -3941,7 +3941,7 @@
 					)
 				)
 				(pin power_in line
-					(at -7.62 -5.08 0)
+					(at -7.62 -2.54 0)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -3994,24 +3994,6 @@
 						)
 					)
 				)
-				(pin output line
-					(at 7.62 5.08 180)
-					(length 2.54)
-					(name "VREF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at 7.62 0 180)
 					(length 2.54)
@@ -4048,29 +4030,32 @@
 						)
 					)
 				)
-				(pin input line
-					(at -7.62 -2.54 0)
+			)
+			(symbol "TCAN332GD_1_0"
+				(pin no_connect line
+					(at 7.62 -2.54 180)
 					(length 2.54)
-					(name "RS"
+					(hide yes)
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "8"
+					(number "[5,8]"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.635 0.635)
 							)
 						)
 					)
 				)
 			)
-			(symbol "SN65HVD231QDRG4Q1_1_1"
+			(symbol "TCAN332GD_1_1"
 				(rectangle
 					(start -5.08 7.62)
-					(end 5.08 -7.62)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0)
 						(type solid)
@@ -13462,12 +13447,6 @@
 		(uuid "343c0c01-0ac3-490e-b6e1-b28136d6ecc6")
 	)
 	(junction
-		(at 196.85 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "356ddc7f-a481-479a-bdd0-887e98617164")
-	)
-	(junction
 		(at 77.47 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13876,10 +13855,6 @@
 	(no_connect
 		(at 257.81 59.69)
 		(uuid "246b5d51-eae4-4c10-b1eb-82da97b5a1fb")
-	)
-	(no_connect
-		(at 213.36 22.86)
-		(uuid "5eab1711-643b-47d0-860c-d04a7548bca9")
 	)
 	(no_connect
 		(at 45.72 185.42)
@@ -15457,16 +15432,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 33.02) (xy 198.12 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ef1e18c-5edb-4d7f-9f73-47a43462df18")
-	)
-	(wire
-		(pts
 			(xy 35.56 147.32) (xy 36.83 147.32)
 		)
 		(stroke
@@ -16757,16 +16722,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 34.29) (xy 196.85 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1ca7f56-f359-4ba8-a4cd-506d540bba7f")
-	)
-	(wire
-		(pts
 			(xy 77.47 50.8) (xy 77.47 52.07)
 		)
 		(stroke
@@ -17527,7 +17482,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 30.48) (xy 196.85 33.02)
+			(xy 196.85 30.48) (xy 196.85 31.75)
 		)
 		(stroke
 			(width 0)
@@ -30092,6 +30047,211 @@
 		)
 	)
 	(symbol
+		(lib_id "ic_interface:TCAN332GD")
+		(at 205.74 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7098d080-f3c4-405e-bc78-da4a0a25c53f")
+		(property "Reference" "U4"
+			(at 205.74 16.51 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "${MANUFACTURER PART NUMBER}"
+			(at 205.74 19.05 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ic_interface:TCAN332GD"
+			(at 205.74 36.83 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/library/datasheet/TCAN33x.pdf"
+			(at 205.74 39.37 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "${MANUFACTURER} ${INTERFACE} ${DATA RATE} ${VOLTAGE} ${MINIMUM TEMPERATURE} ${MAXIMUM TEMPERATURE} ${PACKAGE} ${RATINGS}"
+			(at 205.74 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TCAN332GD"
+			(at 205.74 44.45 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "CAN transceiver"
+			(at 205.74 46.99 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Data Rate" "5Mbps"
+			(at 205.74 49.53 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "3-3.6V"
+			(at 205.74 52.07 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Temperature" "-40°C"
+			(at 205.74 54.61 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Temperature" "+125°C"
+			(at 205.74 57.15 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOIC-8"
+			(at 205.74 59.69 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ratings" "AEC-Q100"
+			(at 205.74 62.23 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mass" "N/A"
+			(at 205.74 64.77 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "80b642e8-b081-45a8-838e-27541e840899")
+		)
+		(pin "4"
+			(uuid "5d6324d4-75e2-433a-850b-d09fc612bc95")
+		)
+		(pin "6"
+			(uuid "6695e26b-9028-4027-96fb-4c9189ad6621")
+		)
+		(pin "1"
+			(uuid "632b68fd-2586-45d4-979b-9db34fac55f0")
+		)
+		(pin "7"
+			(uuid "8a24ca9f-8c3a-47fa-bbd0-f0db5736bdf6")
+		)
+		(pin "3"
+			(uuid "3af3c333-7b8a-4882-898f-b0fafa3604e0")
+		)
+		(pin "[5,8]"
+			(uuid "8d2f64be-7009-4646-94f1-482808fd34a5")
+		)
+		(instances
+			(project "usagi-core"
+				(path "/c5a351f9-c9b2-496a-891c-8f2a6c4c8e67"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "electromechanical_connector:2200980471")
 		(at 154.94 110.49 0)
 		(mirror y)
@@ -30618,214 +30778,6 @@
 			(project "usagi-core"
 				(path "/c5a351f9-c9b2-496a-891c-8f2a6c4c8e67"
 					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ic_interface:SN65HVD231QDRG4Q1")
-		(at 205.74 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7d673ba1-25d5-459c-952c-60a431e8224b")
-		(property "Reference" "U4"
-			(at 205.74 16.51 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "${MANUFACTURER PART NUMBER}"
-			(at 205.74 19.05 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ic_interface:SN65HVD231QDRG4Q1"
-			(at 205.74 39.37 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${KIPRJMOD}/library/datasheet/SN65HVD230_1_2Q-Q1.pdf"
-			(at 205.74 41.91 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "${MANUFACTURER} ${INTERFACE} ${DATA RATE} ${VOLTAGE} ${MINIMUM TEMPERATURE} ${MAXIMUM TEMPERATURE} ${PACKAGE} ${RATINGS}"
-			(at 205.74 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 205.74 44.45 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "SN65HVD231QDRG4Q1"
-			(at 205.74 46.99 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Interface" "CAN transceiver"
-			(at 205.74 49.53 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Data Rate" "1Mbps"
-			(at 205.74 52.07 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "3-3.6V"
-			(at 205.74 54.61 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Temperature" "-40°C"
-			(at 205.74 57.15 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Maximum Temperature" "+125°C"
-			(at 205.74 59.69 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOIC-8"
-			(at 205.74 62.23 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Ratings" "AEC-Q100"
-			(at 205.74 64.77 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mass" "N/A"
-			(at 205.74 67.31 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "067a520a-598c-47d5-8979-b16d5f0018c7")
-		)
-		(pin "1"
-			(uuid "6d9112f3-3178-4369-a516-bae83a8487db")
-		)
-		(pin "6"
-			(uuid "6d0f3d15-cb16-497b-8f8f-3779f249a657")
-		)
-		(pin "8"
-			(uuid "39b98014-3258-4013-a1ca-6750cb2e9e4b")
-		)
-		(pin "3"
-			(uuid "af524d14-c83c-489e-a78b-530467dabd6d")
-		)
-		(pin "2"
-			(uuid "395c9def-40b0-4d71-a9f0-d4ef7763fb29")
-		)
-		(pin "4"
-			(uuid "480f8815-f107-444c-838f-da4041784c29")
-		)
-		(pin "5"
-			(uuid "27ed1fd1-9246-45bb-8de7-5804357abd40")
-		)
-		(instances
-			(project "usagi-core"
-				(path "/c5a351f9-c9b2-496a-891c-8f2a6c4c8e67"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -37579,7 +37531,7 @@
 	)
 	(symbol
 		(lib_id "miscellaneous:GND")
-		(at 196.85 34.29 0)
+		(at 196.85 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37590,7 +37542,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1285f1e-faa1-4fe2-9e6c-d91eeebea46e")
 		(property "Reference" "#PWR024"
-			(at 196.85 44.45 0)
+			(at 196.85 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37601,7 +37553,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 38.1 0)
+			(at 196.85 35.56 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37611,7 +37563,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 34.29 0)
+			(at 196.85 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37622,7 +37574,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 34.29 0)
+			(at 196.85 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37633,7 +37585,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 196.85 34.29 0)
+			(at 196.85 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
